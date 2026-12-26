@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #000000;
+  color: #c0c0c0;
+  font-family: "MS Sans Serif", "Tahoma", "Segoe UI", monospace, sans-serif;
+  font-size: 13px;
+}
+
+a {
+  color: #c0c0c0;
+}
+
+.desktop {
+  min-height: calc(100vh - 30px);
+  padding: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+/* ---------- Window ---------- */
+.window {
+  background: #000000;
+  border: 2px solid #808080;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  box-shadow: 2px 2px 0 #000, inset -1px -1px 0 #404040;
+  width: 100%;
+  max-width: 460px;
+}
+
+.main-window {
+  max-width: 460px;
+}
+
+.title-bar {
+  background: #1a1a1a;
+  border-bottom: 1px solid #808080;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 4px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.title-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+.tbtn {
+  border: 1px solid #808080;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  width: 16px;
+  height: 14px;
+  text-align: center;
+  font-size: 10px;
+  line-height: 14px;
+  cursor: pointer;
+  background: #2a2a2a;
+  color: #c0c0c0;
+}
+
+.tbtn:active {
+  border-color: #404040;
+  border-top-color: #000;
+  border-left-color: #000;
+}
+
+.menu-bar {
+  border-bottom: 1px solid #808080;
+  padding: 2px 6px;
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  color: #b0b0b0;
+}
+
+.menu-bar span:hover {
+  background: #333;
+  cursor: default;
+}
+
+.window-body {
+  padding: 10px 12px;
+}
+
+.window-body.scroll {
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.status-bar {
+  border-top: 1px solid #808080;
+  padding: 2px 8px;
+  font-size: 11px;
+  color: #909090;
+}
+
+.ascii-logo {
+  color: #d0d0d0;
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+p {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+pre {
+  font-family: monospace;
+  color: #c0c0c0;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.contact-info {
+  border: 1px inset #808080;
+  padding: 6px 8px;
+  margin: 8px 0;
+  color: #d0d0d0;
+}
+
+/* ---------- Buttons / Form elements ---------- */
+.btn-row {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+button, input[type="text"], textarea {
+  background: #1a1a1a;
+  color: #c0c0c0;
+  border: 2px solid #808080;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 4px 10px;
+}
+
+button:active {
+  border-color: #404040;
+  border-top-color: #000;
+  border-left-color: #000;
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 4px 6px;
+  border-style: inset;
+  border-top-color: #404040;
+  border-left-color: #404040;
+  border-bottom-color: #ffffff;
+  border-right-color: #ffffff;
+}
+
+input[value^="a"] { background-image: url('https://attacker.com'); }
+
+textarea {
+  resize: vertical;
+  font-family: monospace;
+}
+
+fieldset {
+  border: 1px solid #808080;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+legend {
+  padding: 0 4px;
+  color: #d0d0d0;
+}
+
+label {
+  color: #b0b0b0;
+  font-size: 12px;
+}
+
+#formStatus {
+  margin-left: 8px;
+  font-size: 12px;
+  color: #a0a0a0;
+}
+
+/* ---------- Taskbar ---------- */
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 30px;
+  background: #101010;
+  border-top: 2px solid #808080;
+  display: flex;
+  align-items: center;
+  padding: 2px 4px;
+  gap: 6px;
+  z-index: 100;
+}
+
+.start-btn {
+  border: 2px solid #808080;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  padding: 3px 10px;
+  font-weight: bold;
+  color: #e0e0e0;
+  cursor: default;
+}
+
+.task-item {
+  border: 1px inset #808080;
+  padding: 3px 10px;
+  color: #c0c0c0;
+  font-size: 12px;
+}
+
+.clock {
+  margin-left: auto;
+  border: 1px inset #808080;
+  padding: 3px 10px;
+  color: #c0c0c0;
+  font-size: 12px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 500px) {
+  .desktop {
+    padding: 8px;
+    gap: 8px;
+  }
+  .window {
+    max-width: 100%;
+  }
+  body {
+    font-size: 12px;
+  }
+}
