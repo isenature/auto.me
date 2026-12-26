@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>POWERTEK</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="user-profile">
+ <span class="username">&lt;&gt;&amp;&quot;&#x27;&apos;</span>
+</div>
+
+<div class="taskbar">
+  <div class="start-btn" id="startBtn">Start</div>
+  <div class="task-item active">AI-Powered Applications.</div>
+  <div class="clock" id="clock">00:00</div>
+</div>
+
+<div class="desktop">
+
+  <div class="window main-window">
+    <div class="title-bar">
+      <span class="title-text">POWERTEK - Main Menu</span>
+      <div class="title-buttons">
+        <span class="tbtn">_</span><span class="tbtn">□</span><span class="tbtn">X</span>
+      </div>
+    </div>
+    <div class="menu-bar">
+      <span>File</span><span>Edit</span><span>View</span><span>Help</span>
+    </div>
+    <div class="window-body">
+      <pre class="ascii-logo">
+
+AUTO/ELECTRO  REPAIR CO.
+  
+Welcome to PowerTek, 
+your trusted local experts for complete car care, advanced auto mechanics, and precision vehicle electronis repair.
+from engine trouble to complex dashbord wiring, our certified technicians fix your car right the first time.We combine
+old-school mechanical skill with modern computer diagnostics to get you back on the road safely.Car troble is stressful
+but fixing it shouldn*t be.At PowerTek we provide honest work with expert specialized electronic solutions.
+      </pre>
+      <p>Repair of cars, electric motors, batteries and wiring.</p>
+      <p>Since 1971.</p>
+
+      <div class="btn-row">
+        <button onclick="showWindow('services')">Services</button>
+        <button onclick="showWindow('about')">About</button>
+        <button onclick="showWindow('contact')">Contact</button>
+      </div>
+    </div>
+    <div class="status-bar">Ready</div>
+  </div>
+
+  <div class="window" id="services" style="display:none;">
+    <div class="title-bar">
+      <span class="title-text">Services - Notepad</span>
+      <div class="title-buttons">
+        <span class="tbtn" onclick="hideWindow('services')">X</span>
+      </div>
+    </div>
+    <div class="menu-bar">
+      <span>File</span><span>Edit</span><span>Search</span><span>Help</span>
+    </div>
+    <div class="window-body scroll">
+<pre>
+==========================================
+ SERVICE LIST
+==========================================
+
+CAR REPAIR
+    - Engine diagnostics
+    - Brake system service
+    - Suspension repair
+    - General maintenance
+
+ELECTRIC MOTOR REPAIR
+    - Rewinding
+    - Bearing replacement
+    - Motor testing / balancing
+
+BATTERY SERVICE
+    - Battery testing
+    - Battery replacement
+    - Charging system repair
+
+WIRING
+    - Wiring harness repair
+    - Short circuit diagnosis
+    - Custom wiring jobs
+
+SALES
+    - Used and new parts
+    - Batteries
+    - Motors
+    - Cables and connectors
+
+==========================================
+ Prices available on request. Call or use
+ the Contact form for a free quote.
+==========================================
+</pre>
+    </div>
+    <div class="status-bar">items</div>
+  </div>
+
+  <div class="window" id="about" style="display:none;">
+    <div class="title-bar">
+      <span class="title-text">About - Notepad</span>
+      <div class="title-buttons">
+        <span class="tbtn" onclick="hideWindow('about')">X</span>
+      </div>
+    </div>
+    <div class="menu-bar">
+      <span>File</span><span>Edit</span><span>Search</span><span>Help</span>
+    </div>
+    <div class="window-body scroll">
+<pre>
+ PowerTek. 
+------------------
+We repair cars and electric equipment:
+motors, batteries, daynamo and wiring/rewiring systems.
+
+We also sell car parts, dynamo, batteries and motors,
+new and used.
+
+
+
+Hours:
+  Mon - Fri : 09:00 - 18:00
+  Sat       : 12:00 - 18:00
+  Sun       : Closed
+</pre>
+    </div>
+    <div class="status-bar">Ready</div>
+  </div>
+
+  <div class="window" id="contact" style="display:none;">
+    <div class="title-bar">
+      <span class="title-text">Contact - Notepad</span>
+      <div class="title-buttons">
+        <span class="tbtn" onclick="hideWindow('contact')">X</span>
+      </div>
+    </div>
+    <div class="menu-bar">
+      <span>File</span><span>Edit</span><span>Help</span>
+    </div>
+    <div class="window-body">
+      <p>Contact us directly:</p>
+      <pre class="contact-info">Phone : (0047) 968 28 852
+Email : service@powertek.com
+Address: Elverum Garage 711, Industrial District</pre>
+
+      <fieldset>
+        <legend>Send a message</legend>
+        <form id="contactForm">
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required><br><br>
+
+          <label for="phone">Phone:</label><br>
+          <input type="text" id="phone" name="phone"><br><br>
+
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+          <button type="submit">Send</button>
+          <span id="formStatus"></span>
+        </form>
+      </fieldset>
+    </div>
+    <div class="status-bar" id="contactStatus">Ready</div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
